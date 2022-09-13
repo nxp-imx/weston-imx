@@ -40,6 +40,7 @@
 #include <drm_fourcc.h>
 #include <poll.h>
 #include <errno.h>
+#include <sys/stat.h> /* stat() */
 
 #include <libweston/libweston.h>
 #include "g2d-renderer.h"
