@@ -146,7 +146,6 @@ struct g2d_surface_state {
 	struct g2d_dmabuf_info g2d_dmabuf;
 	struct g2d_buf *shm_buf;
 	struct g2d_buf *dma_buf;
-	int shm_buf_length;
 	int bpp;
 
 	struct weston_surface *surface;
