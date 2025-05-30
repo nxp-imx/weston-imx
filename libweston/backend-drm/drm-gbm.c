@@ -901,7 +901,7 @@ drm_output_init_g2d(struct drm_output *output, struct drm_backend *b)
 	uint32_t format = output->format->format;
 	enum g2d_format g2dFormat;
 	uint32_t i = 0;
-	struct drm_device *device = b->drm;
+	struct drm_device *device = output->device;
 	const struct weston_renderer *renderer = b->compositor->renderer;
 
 	switch (format) {
