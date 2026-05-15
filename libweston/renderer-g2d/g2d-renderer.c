@@ -1406,8 +1406,7 @@ g2d_renderer_repaint_output(struct weston_output *output,
 	go->drm_hw_buffer->reserved[1] = fence_fd;
 #endif
 
-	if(fence_fd == -1)
-		g2d_finish(gr->handle);
+	g2d_finish(gr->handle);
 
 	wl_signal_emit(&output->frame_signal, output_damage);
 }
