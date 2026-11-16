@@ -488,7 +488,8 @@ drm_fb_get_from_dmabuf_attributes(struct dmabuf_attributes *attributes,
 	ARRAY_COPY(import_mod.offsets, attributes->offset);
 
 	/* skip bo import if dmabuf is using direct-display extension */
-	if (direct_display) {
+	if (direct_display ||
+	    backend->compositor->renderer->type == WESTON_RENDERER_G2D) {
 		fb->direct_display = true;
 		/* we're making a dup of the fds from attributes->fd as
 		 * opposed to just copying the fds with ARRAY_COPY() */
