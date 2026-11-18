@@ -2,34 +2,34 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-08-25T03:51:21Z",
+    "created": "2026-11-15T12:56:50Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.28"
   },
-  "name": "weston-10-imx-lf-6.18.37-2.1.0",
+  "name": "weston-10-imx-lf-6.18.54-2.2.0",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/19b4fec2-a5c9-46d7-bec2-bfdb3dc78854",
+  "documentNamespace": "https://nxp.com/spdx/b223a775-96bf-4227-b9df-cad23cfe3944",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854",
+      "SPDXID": "SPDXRef-package-b223a775-96bf-4227-b9df-cad23cfe3944",
       "name": "weston-10-imx",
-      "versionInfo": "lf-6.18.37-2.1.0",
+      "versionInfo": "lf-6.18.54-2.2.0",
       "licenseConcluded": "MIT",
       "licenseDeclared": "MIT",
-      "downloadLocation": "https://github.com/nxp-imx/weston-imx -b lf-6.18.37-2.1.0-weston-10",
+      "downloadLocation": "https://github.com/nxp-imx/weston-imx -b lf-6.18.54-2.2.0-weston-10",
       "originator": "Organization: NXP (MIT)                              Weston (MIT) - http://github.com/wayland-project/weston/",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854---d01cb93c-d7c1-4b1c-bceb-7d30530a09f6",
+      "SPDXID": "SPDXRef-package-d01cb93c-d7c1-4b1c-bceb-7d30530a09f6",
       "name": "Weston",
       "versionInfo": "10.0.5",
       "licenseConcluded": "MIT",
-      "licenseDeclared": "NOASSERTION",
+      "licenseDeclared": "X11",
       "homepage": "http://wayland.freedesktop.org/",
       "downloadLocation": "NOASSERTION",
       "originator": "Organization: unknown",
@@ -42,17 +42,17 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854"
+      "relatedSpdxElement": "SPDXRef-package-b223a775-96bf-4227-b9df-cad23cfe3944"
     },
     {
-      "spdxElementId": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854",
+      "spdxElementId": "SPDXRef-package-b223a775-96bf-4227-b9df-cad23cfe3944",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854---d01cb93c-d7c1-4b1c-bceb-7d30530a09f6"
+      "relatedSpdxElement": "SPDXRef-package-d01cb93c-d7c1-4b1c-bceb-7d30530a09f6"
     },
     {
-      "spdxElementId": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854",
+      "spdxElementId": "SPDXRef-package-b223a775-96bf-4227-b9df-cad23cfe3944",
       "relationshipType": "DYNAMIC_LINK",
-      "relatedSpdxElement": "SPDXRef-package-19b4fec2-a5c9-46d7-bec2-bfdb3dc78854---d01cb93c-d7c1-4b1c-bceb-7d30530a09f6"
+      "relatedSpdxElement": "SPDXRef-package-d01cb93c-d7c1-4b1c-bceb-7d30530a09f6"
     }
   ]
 }
