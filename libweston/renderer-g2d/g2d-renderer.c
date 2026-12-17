@@ -146,7 +146,6 @@ struct g2d_surface_state {
 	struct g2d_dmabuf_info g2d_dmabuf;
 	struct g2d_buf *shm_buf;
 	struct g2d_buf *dma_buf;
-	int shm_buf_length;
 	int bpp;
 
 	struct weston_surface *surface;
@@ -803,7 +802,25 @@ repaint_region(struct weston_paint_node *pnode,
 	positions_size = n * nvtx_max * sizeof *positions;
 	positions = wl_array_add(&gr->position_stream, positions_size);
 
-	if(src_width != -1 && src_width > 0 && src_x >=0 && src_y >= 0
+	if(pnode->view->geometry.scissor_enabled)
+	{
+		srcRect.left = pnode->view->geometry.scissor.extents.x1 * scale;
+		if (srcRect.left >= srcsurface.base.width)
+			srcRect.left = 0;
+
+		srcRect.right = pnode->view->geometry.scissor.extents.x2 * scale;
+		if (srcRect.right > srcsurface.base.width)
+			srcRect.right = srcsurface.base.width;
+
+		srcRect.top = pnode->view->geometry.scissor.extents.y1 * scale;
+		if (srcRect.top >= srcsurface.base.height)
+			srcRect.top = 0;
+
+		srcRect.bottom = pnode->view->geometry.scissor.extents.y2 * scale;
+		if (srcRect.bottom > srcsurface.base.height)
+			srcRect.bottom = srcsurface.base.height;
+	}
+	else if(src_width != -1 && src_width > 0 && src_x >=0 && src_y >= 0
 		&& src_x < gs->g2d_surface.base.width
 		&& src_y < gs->g2d_surface.base.height)
 	{
